@@ -23,6 +23,7 @@ There is no build step. Serve the folder with any static server, for example `py
 
 ## Credits
 
+- Idea and art direction: [grvvtyy](https://github.com/grvvtyy). Code written with Claude.
 - [three.js](https://threejs.org), MIT licence.
 - Typefaces: Manufacturing Consent and IM Fell French Canon, SIL Open Font Licence. The licences are in `fonts/`.
 - Music: J. S. Bach, *Herzlich tut mich verlangen*, BWV 727, from a public domain score of the [Mutopia Project](https://www.mutopiaproject.org).
