@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ancilla Domini</title>
+<meta name="claude:search" content="An immersive 3D website about great pipe organs, drawn like an old engraving. A man with a lantern walks along a road; the world tips over, the road stands up and turns out to be an organ pipe. You then climb a candlelit tower of eight carved organs, each with a filmed concert, its next live stream and pipes that can be played by touch. Dark academia, vertical scrolling, calendar of organ livestreams.">
+<meta name="description" content="A climb through the great organs of the world.">
+<meta property="og:title" content="Ancilla Domini">
+<meta property="og:description" content="A climb through the great organs of the world.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://grvvtyy.github.io/ancilla-domini/">
+<meta property="og:image" content="https://grvvtyy.github.io/ancilla-domini/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#cfae7c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23160d08'/%3E%3Cpath d='M7 27V15M12 27V10M17 27V4M22 27V10M27 27V15' stroke='%23e3c08a' stroke-width='3' transform='translate(-1 0)'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="wait day">
+<canvas id="gl" aria-hidden="true"></canvas>
+<main>
+  <section id="home"><h1>Ancilla Domini</h1><button class="go" id="begin">Climb</button></section>
+  <section id="place" aria-live="polite" inert>
+    <h2 id="name"></h2>
+    <p id="city"></p>
+    <p id="organ"></p>
+    <div class="row" id="act"></div>
+  </section>
+  <aside id="next" inert><p id="nextT"></p><button id="cal">All live streams</button></aside>
+  <nav id="floors" aria-label="Organs" inert></nav>
+  <button id="snd" aria-pressed="false">Sound off</button>
+  <p id="hint" aria-hidden="true">Touch a pipe</p>
+</main>
+<dialog id="list" aria-labelledby="listH"><button class="x" data-close>Close</button><h2 id="listH">Live streams</h2><p id="zone"></p><ol id="rows"></ol><p class="small">Dates announced by the churches. The chorale is Bach's BWV 727, played by the site itself from a public domain score of the Mutopia Project.</p></dialog>
+<dialog id="film" aria-labelledby="filmT"><button class="x" data-close>Close</button><div id="frame"></div><p id="filmT"></p></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
